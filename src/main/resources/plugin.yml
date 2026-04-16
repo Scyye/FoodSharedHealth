@@ -1,0 +1,7 @@
+name: FoodSharedHealth
+version: '1.0'
+main: dev.scyye.foodSharedHealth.FoodSharedHealth
+api-version: '1.21'
+prefix: foodsharedhealth
+authors: [ Scyye ]
+description: Shared health, as well as gaining hearts for every unique food eaten.
